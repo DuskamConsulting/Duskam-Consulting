@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Duskam Consulting </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-md fixed w-full z-10">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold text-blue-600">Duskam Consulting</h1>
+      <nav class="space-x-4">
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#services" class="hover:text-blue-600">Services</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white text-center px-6">
+    <div>
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">Welcome to Duskam Consulting</h2>
+      <p class="text-lg md:text-2xl mb-6">Your trusted IT partner for projects, support, and growth</p>
+      <a href="#contact" class="bg-white text-blue-600 px-6 py-3 rounded-full shadow hover:bg-gray-200 transition">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-4 text-center">About Us</h2>
+    <p class="text-lg text-gray-600">At Duskam Consulting, we’re here to make technology simple, reliable, and stress-free for small and growing businesses. We know IT can feel overwhelming, so our goal is to be the trusted partner you can count on whenever you need a hand.</p>
+    <br>
+      <P>From project management to technical support and system development, we focus on practical solutions that fit your business — no jargon, no overcomplication. Whether you’re tackling a new project, fixing day-to-day IT issues, or looking to improve your systems, we’ll work alongside you every step of the way.</p>
+        <br>
+      <p>We believe in keeping things clear, approachable, and tailored to your needs, so you can focus on running your business while we take care of the technology..</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-100 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8 text-center">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white shadow rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">Project Management Support</h3>
+          <p class="text-gray-600">Helping you plan, organize, and deliver projects on time and within budget.</p>
+        </div>
+        <div class="bg-white shadow rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">IT Technical Support</h3>
+          <p class="text-gray-600">Reliable day-to-day tech support to keep your business running smoothly.</p>
+        </div>
+        <div class="bg-white shadow rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">System Development Support</h3>
+          <p class="text-gray-600">Building and improving systems that grow with your business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+    <form class="space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-3 rounded" required>
+      <input type="email" placeholder="Your Email" class="w-full border p-3 rounded" required>
+      <textarea placeholder="Your Message" class="w-full border p-3 rounded" rows="5" required></textarea>
+      <button class="bg-blue-600 text-white px-6 py-3 rounded shadow hover:bg-blue-700 transition">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>&copy; 2025 Duskam Consulting. All rights reserved.</p>
+  </footer>
+</body>
+</html>
